@@ -9,7 +9,7 @@ A reusable prompt system that turns people's real worries into short, honest UGC
 ## Business chosen
 
 **Curl Craze Beauty Parlour, Moje Aali, Lohegaon, Pune.** It is a real local parlour, owned by
-Shivani's aunt and featured with permission. The ads are for its Ultimate Beauty Package (₹1,999).
+my aunt and featured with permission. The ads are for its Ultimate Beauty Package (₹1,999).
 
 ## The problem these ads solve
 
@@ -51,7 +51,7 @@ flowchart LR
 
 UGC works because it feels real, so these ads follow three rules:
 
-- **No fake reviews.** In the scripts, the speaker says a relative owns the parlour. In the cartoon, the
+- **No fake reviews.** In the scripts, I say that this is my aunt's parlour. In the cartoon, the
   customer is imaginary, only asks questions, and the last scene says so.
 - **Every ad is labelled "Ad".** Indian advertising guidelines ask for a label when someone promotes
   a relative's business.
@@ -67,6 +67,6 @@ General skin advice is listed with its sources in the [brief](curl-craze-ads/bri
 
 ## Who did what
 
-**Shivani** chose the business, the package and the four worries. **Claude** wrote the prompts,
+I chose the business, the package and the four worries. **Claude** wrote the prompts,
 hooks, scripts and captions from them, and made the slides and the cartoon video. The voices are
 computer-generated.
